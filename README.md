@@ -33,6 +33,20 @@ My focus is software that is **reliable, testable, maintainable, observable, and
 
 ## Featured Engineering
 
+### RideRescue
+
+**Live mobile auto repair platform for southeastern Wisconsin**
+
+I built RideRescue by combining 20 years in automotive repair with software engineering. Drivers can find services for their exact vehicle and request mobile repair at home or work.
+
+[**Visit the live site**](https://www.getriderescue.com/)
+
+- Built a vehicle picker backed by a server-side SQLite catalog that matches make, year, model, trim, and engine to available services and prices.
+- Developed a service manager for reviewing requests, assigning technicians, and sharing progress updates and digital inspections with customers.
+- Deployed the Flask application on AWS Lightsail behind Nginx with HTTPS and rate-limited catalog lookups.
+
+**Stack** · Python · Flask · JavaScript · SQLite · Linux · Nginx · AWS Lightsail
+
 ### Howlsy
 
 **AI powered project assistant and knowledge platform**
