@@ -41,7 +41,7 @@ My focus is software that is **reliable, testable, maintainable, observable, and
 
 I built RideRescue by combining 20 years in automotive repair with software engineering. Drivers can find services for their exact vehicle and request mobile repair at home or work.
 
-[**Visit the live site**](https://www.getriderescue.com/)
+[**Visit the live site**](https://www.getriderescue.com/) · [**Engineering case study**](./RIDERESCUE_CASE_STUDY.md)
 
 - Built a vehicle picker backed by a server-side SQLite catalog that matches make, year, model, trim, and engine to available services and prices.
 - Developed a service manager for reviewing requests, assigning technicians, and sharing progress updates and digital inspections with customers.
