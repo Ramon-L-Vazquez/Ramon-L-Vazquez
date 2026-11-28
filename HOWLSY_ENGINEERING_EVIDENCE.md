@@ -120,7 +120,7 @@ Howlsy uses multiple validation layers rather than relying on manual clicking:
 
 - [Howlsy Engineering Case Study](./HOWLSY_CASE_STUDY.md)
 - [Architecture Overview](./HOWLSY_ARCHITECTURE.md)
-- [Engineering Timeline](./HOWLSY_ENGINEERING_TIMELINE.md)
+- [Engineering Timeline](./HOWLSY_TIMELINE.md)
 - [Sanitized Engineering Patterns](./HOWLSY_ENGINEERING_PATTERNS.md)
 
 ## Why the production repository is private
