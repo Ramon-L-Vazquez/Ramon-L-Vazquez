@@ -13,6 +13,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn_Ramon_Vazquez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rvazqu21/)
 [![GitHub](https://img.shields.io/badge/GitHub_Ramon_Vazquez-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ramon-L-Vazquez)
 
+[**Resume (PDF)**](./Ramon-Vazquez-Resume.pdf)
+
 </div>
 
 <br>
